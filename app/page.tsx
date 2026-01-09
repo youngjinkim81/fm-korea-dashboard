@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo } from 'react';
 import {
   BarChart,
   Bar,
@@ -98,12 +98,69 @@ export default function Dashboard() {
       });
   }, []);
 
-  const filteredComments = comments.filter((comment) => {
-    if (selectedCompany && !comment.companies.includes(selectedCompany)) return false;
-    if (selectedCategory && !comment.main_category.includes(selectedCategory)) return false;
-    if (selectedSentiment && comment.sentiment.toString() !== selectedSentiment) return false;
-    return true;
-  });
+  // 필터링된 댓글
+  const filteredComments = useMemo(() => {
+    return comments.filter((comment) => {
+      if (selectedCompany && !comment.companies.includes(selectedCompany)) return false;
+      if (selectedCategory && !comment.main_category.includes(selectedCategory)) return false;
+      if (selectedSentiment && comment.sentiment.toString() !== selectedSentiment) return false;
+      return true;
+    });
+  }, [comments, selectedCompany, selectedCategory, selectedSentiment]);
+
+  // 동적 통계 계산
+  const dynamicStats = useMemo(() => {
+    const stats = {
+      companyMentions: {} as { [key: string]: number },
+      categoryDistribution: {} as { [key: string]: number },
+      sentimentDistribution: {} as { [key: string]: number },
+    };
+
+    filteredComments.forEach((comment) => {
+      // 기관 언급
+      if (comment.companies) {
+        comment.companies.split(';').forEach((company) => {
+          stats.companyMentions[company] = (stats.companyMentions[company] || 0) + 1;
+        });
+      }
+
+      // 카테고리
+      comment.main_category.split(';').forEach((cat) => {
+        stats.categoryDistribution[cat] = (stats.categoryDistribution[cat] || 0) + 1;
+      });
+
+      // 감성
+      const sentimentKey = comment.sentiment.toString();
+      stats.sentimentDistribution[sentimentKey] = (stats.sentimentDistribution[sentimentKey] || 0) + 1;
+    });
+
+    return stats;
+  }, [filteredComments]);
+
+  // 차트 데이터
+  const companyData = useMemo(() => {
+    return Object.entries(dynamicStats.companyMentions)
+      .map(([name, value]) => ({ name, value }))
+      .sort((a, b) => b.value - a.value);
+  }, [dynamicStats.companyMentions]);
+
+  const sentimentData = useMemo(() => {
+    return Object.entries(dynamicStats.sentimentDistribution).map(
+      ([sentiment, count]) => ({
+        name: SENTIMENT_LABELS[sentiment],
+        value: count,
+        sentiment,
+      })
+    );
+  }, [dynamicStats.sentimentDistribution]);
+
+  const categoryData = useMemo(() => {
+    return Object.entries(dynamicStats.categoryDistribution)
+      .map(([name, size]) => ({ name, size }))
+      .sort((a, b) => b.size - a.size);
+  }, [dynamicStats.categoryDistribution]);
+
+  const topWords = wordcloud.slice(0, 30);
 
   if (loading) {
     return (
@@ -121,28 +178,6 @@ export default function Dashboard() {
     );
   }
 
-  // 회사별 언급 차트 데이터
-  const companyData = Object.entries(statistics.company_mentions)
-    .map(([name, value]) => ({ name, value }))
-    .sort((a, b) => b.value - a.value);
-
-  // 감성 분포 차트 데이터
-  const sentimentData = Object.entries(statistics.sentiment_distribution).map(
-    ([sentiment, count]) => ({
-      name: SENTIMENT_LABELS[sentiment],
-      value: count,
-      sentiment,
-    })
-  );
-
-  // 카테고리 분포 (Treemap용)
-  const categoryData = Object.entries(statistics.category_distribution)
-    .map(([name, size]) => ({ name, size }))
-    .sort((a, b) => b.size - a.size);
-
-  // 워드클라우드 상위 30개
-  const topWords = wordcloud.slice(0, 30);
-
   return (
     <div className="min-h-screen bg-gray-900 text-gray-100">
       {/* Header */}
@@ -159,7 +194,7 @@ export default function Dashboard() {
       <div className="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8">
         <div className="bg-gray-800 rounded-lg p-4 flex flex-wrap gap-4">
           <div>
-            <label className="block text-sm font-medium mb-1">회사</label>
+            <label className="block text-sm font-medium mb-1">기관</label>
             <select
               value={selectedCompany}
               onChange={(e) => setSelectedCompany(e.target.value)}
@@ -234,9 +269,14 @@ export default function Dashboard() {
       {/* Charts */}
       <div className="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* 회사별 언급 */}
+          {/* 기관별 언급 */}
           <div className="bg-gray-800 rounded-lg p-6">
-            <h2 className="text-xl font-bold mb-4">회사별 언급 횟수</h2>
+            <h2 className="text-xl font-bold mb-4">
+              기관별 언급 횟수
+              {(selectedCompany || selectedCategory || selectedSentiment) && (
+                <span className="text-sm text-gray-400 ml-2">(필터링됨)</span>
+              )}
+            </h2>
             <ResponsiveContainer width="100%" height={300}>
               <BarChart data={companyData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
@@ -246,14 +286,31 @@ export default function Dashboard() {
                   contentStyle={{ backgroundColor: '#1F2937', border: 'none' }}
                   labelStyle={{ color: '#F3F4F6' }}
                 />
-                <Bar dataKey="value" fill="#3B82F6" />
+                <Bar
+                  dataKey="value"
+                  fill="#3B82F6"
+                  onClick={(data) => {
+                    if (data && data.name) {
+                      setSelectedCompany(data.name);
+                    }
+                  }}
+                  style={{ cursor: 'pointer' }}
+                />
               </BarChart>
             </ResponsiveContainer>
+            <p className="text-xs text-gray-400 mt-2 text-center">
+              💡 막대를 클릭하면 해당 기관으로 필터링됩니다
+            </p>
           </div>
 
           {/* 감성 분포 */}
           <div className="bg-gray-800 rounded-lg p-6">
-            <h2 className="text-xl font-bold mb-4">감성 분포</h2>
+            <h2 className="text-xl font-bold mb-4">
+              감성 분포
+              {(selectedCompany || selectedCategory || selectedSentiment) && (
+                <span className="text-sm text-gray-400 ml-2">(필터링됨)</span>
+              )}
+            </h2>
             <ResponsiveContainer width="100%" height={300}>
               <PieChart>
                 <Pie
@@ -265,6 +322,12 @@ export default function Dashboard() {
                   outerRadius={80}
                   fill="#8884d8"
                   dataKey="value"
+                  onClick={(data) => {
+                    if (data && data.sentiment) {
+                      setSelectedSentiment(data.sentiment);
+                    }
+                  }}
+                  style={{ cursor: 'pointer' }}
                 >
                   {sentimentData.map((entry, index) => (
                     <Cell
@@ -279,11 +342,19 @@ export default function Dashboard() {
                 />
               </PieChart>
             </ResponsiveContainer>
+            <p className="text-xs text-gray-400 mt-2 text-center">
+              💡 영역을 클릭하면 해당 감성으로 필터링됩니다
+            </p>
           </div>
 
           {/* 카테고리 분포 */}
           <div className="bg-gray-800 rounded-lg p-6">
-            <h2 className="text-xl font-bold mb-4">카테고리 분포 (Treemap)</h2>
+            <h2 className="text-xl font-bold mb-4">
+              카테고리 분포 (Treemap)
+              {(selectedCompany || selectedCategory || selectedSentiment) && (
+                <span className="text-sm text-gray-400 ml-2">(필터링됨)</span>
+              )}
+            </h2>
             <ResponsiveContainer width="100%" height={300}>
               <Treemap
                 data={categoryData}
@@ -291,12 +362,45 @@ export default function Dashboard() {
                 aspectRatio={4 / 3}
                 stroke="#fff"
                 fill="#8884d8"
-              >
-                {categoryData.map((entry, index) => (
-                  <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
-                ))}
-              </Treemap>
+                content={({ x, y, width, height, index, name }) => {
+                  if (typeof index === 'number' && categoryData[index]) {
+                    return (
+                      <g
+                        onClick={() => setSelectedCategory(name as string)}
+                        style={{ cursor: 'pointer' }}
+                      >
+                        <rect
+                          x={x}
+                          y={y}
+                          width={width}
+                          height={height}
+                          style={{
+                            fill: COLORS[index % COLORS.length],
+                            stroke: '#fff',
+                            strokeWidth: 2,
+                          }}
+                        />
+                        {width > 50 && height > 30 && (
+                          <text
+                            x={(x || 0) + (width || 0) / 2}
+                            y={(y || 0) + (height || 0) / 2}
+                            textAnchor="middle"
+                            fill="#fff"
+                            fontSize={12}
+                          >
+                            {name}
+                          </text>
+                        )}
+                      </g>
+                    );
+                  }
+                  return <g />;
+                }}
+              />
             </ResponsiveContainer>
+            <p className="text-xs text-gray-400 mt-2 text-center">
+              💡 영역을 클릭하면 해당 카테고리로 필터링됩니다
+            </p>
           </div>
 
           {/* 워드클라우드 */}
@@ -332,7 +436,7 @@ export default function Dashboard() {
                   <th className="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase">작성자</th>
                   <th className="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase">답글 수</th>
                   <th className="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase">감성</th>
-                  <th className="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase">회사</th>
+                  <th className="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase">기관</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-700">

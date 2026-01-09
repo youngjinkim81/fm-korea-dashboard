@@ -400,7 +400,7 @@
     "companies": "",
     "main_category": "기술력 평가;실용성/활용;정치/이념",
     "sub_category": "국가간 기술 비교;미래 전망;정치 논쟁;민족주의/애국심",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9359921200",
@@ -426,7 +426,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용;정치/이념",
     "sub_category": "국가간 기술 비교;투자/예산;활용처/수요;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359955602",
@@ -517,7 +517,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용",
     "sub_category": "순위/경쟁력;국가간 기술 비교;소버린 AI;미래 전망",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359893529",
@@ -530,7 +530,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략",
     "sub_category": "순위/경쟁력;성능/품질;국가간 기술 비교;소버린 AI",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359901209",
@@ -608,7 +608,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9359873115",
@@ -1102,7 +1102,7 @@
     "companies": "",
     "main_category": "기술력 평가;정치/이념",
     "sub_category": "순위/경쟁력;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359978536",
@@ -1245,7 +1245,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "성능/품질",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359976672",
@@ -1466,7 +1466,7 @@
     "companies": "정부",
     "main_category": "기술력 평가;정책/전략;실용성/활용;개발 논쟁",
     "sub_category": "국가간 기술 비교;소버린 AI;미래 전망;오픈소스 논란",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360004654",
@@ -1479,7 +1479,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360015749",
@@ -1518,7 +1518,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360027137",
@@ -1700,7 +1700,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360319453",
@@ -2181,7 +2181,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359974981",
@@ -2220,7 +2220,7 @@
     "companies": "SK텔레콤",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9359970275",
@@ -2480,7 +2480,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360088583",
@@ -2506,7 +2506,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359971316",
@@ -2532,7 +2532,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9359972025",
@@ -2792,7 +2792,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 1
   },
   {
     "id": "comment_9359978060",
@@ -3143,7 +3143,7 @@
     "companies": "",
     "main_category": "기술력 평가;정치/이념",
     "sub_category": "순위/경쟁력;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359975483",
@@ -3260,7 +3260,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 5
+    "sentiment": 2
   },
   {
     "id": "comment_9359980226",
@@ -3416,7 +3416,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359978300",
@@ -3442,7 +3442,7 @@
     "companies": "정부",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359980683",
@@ -3455,7 +3455,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359982452",
@@ -3468,7 +3468,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359977233",
@@ -3533,7 +3533,7 @@
     "companies": "정부",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359985324",
@@ -3546,7 +3546,7 @@
     "companies": "정부",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359977614",
@@ -3650,7 +3650,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359978767",
@@ -3819,7 +3819,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359979889",
@@ -3884,7 +3884,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359981428",
@@ -3936,7 +3936,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359992664",
@@ -3962,7 +3962,7 @@
     "companies": "",
     "main_category": "기술력 평가;실용성/활용",
     "sub_category": "국가간 기술 비교;미래 전망",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359980614",
@@ -4261,7 +4261,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9359984015",
@@ -4391,7 +4391,7 @@
     "companies": "",
     "main_category": "정책/전략",
     "sub_category": "소버린 AI",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359986478",
@@ -4404,7 +4404,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 1
   },
   {
     "id": "comment_9359985975",
@@ -4638,7 +4638,7 @@
     "companies": "",
     "main_category": "정책/전략;정치/이념",
     "sub_category": "투자/예산;정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359994629",
@@ -4664,7 +4664,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359989381",
@@ -4690,7 +4690,7 @@
     "companies": "",
     "main_category": "실용성/활용",
     "sub_category": "활용처/수요",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359989682",
@@ -4768,7 +4768,7 @@
     "companies": "LG",
     "main_category": "정책/전략;개발 논쟁",
     "sub_category": "소버린 AI;오픈소스 논란",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9359991432",
@@ -4859,7 +4859,7 @@
     "companies": "",
     "main_category": "기술력 평가;실용성/활용;정치/이념",
     "sub_category": "국가간 기술 비교;활용처/수요;정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359991298",
@@ -5080,7 +5080,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력;성능/품질;국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359993485",
@@ -5106,7 +5106,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359995918",
@@ -5171,7 +5171,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359993711",
@@ -5353,7 +5353,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9359996557",
@@ -5392,7 +5392,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략",
     "sub_category": "국가간 기술 비교;투자/예산",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9360004119",
@@ -5743,7 +5743,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용;정치/이념",
     "sub_category": "성능/품질;국가간 기술 비교;투자/예산;활용처/수요;정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360029293",
@@ -5782,7 +5782,7 @@
     "companies": "",
     "main_category": "실용성/활용;정치/이념",
     "sub_category": "미래 전망;정치 논쟁",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360028538",
@@ -5808,7 +5808,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략",
     "sub_category": "순위/경쟁력;투자/예산",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9359999081",
@@ -5834,7 +5834,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360177718",
@@ -5886,7 +5886,7 @@
     "companies": "정부",
     "main_category": "정책/전략",
     "sub_category": "투자/예산",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9360000862",
@@ -6042,7 +6042,7 @@
     "companies": "",
     "main_category": "정책/전략;실용성/활용",
     "sub_category": "소버린 AI;실용성 의문",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360002874",
@@ -6081,7 +6081,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용;정치/이념",
     "sub_category": "순위/경쟁력;국가간 기술 비교;소버린 AI;활용처/수요;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360003654",
@@ -6107,7 +6107,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360013342",
@@ -6250,7 +6250,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360009293",
@@ -6523,7 +6523,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360017648",
@@ -6562,7 +6562,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용;정치/이념",
     "sub_category": "국가간 기술 비교;투자/예산;미래 전망;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360019307",
@@ -6601,7 +6601,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360008417",
@@ -6640,7 +6640,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;개발 논쟁",
     "sub_category": "순위/경쟁력;국가간 기술 비교;소버린 AI;오픈소스 논란",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360009955",
@@ -6757,7 +6757,7 @@
     "companies": "",
     "main_category": "기술력 평가;정치/이념",
     "sub_category": "순위/경쟁력;국가간 기술 비교;정치 논쟁;민족주의/애국심",
-    "sentiment": 5
+    "sentiment": 2
   },
   {
     "id": "comment_9360016331",
@@ -6848,7 +6848,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360014164",
@@ -6913,7 +6913,7 @@
     "companies": "",
     "main_category": "실용성/활용",
     "sub_category": "미래 전망",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360022324",
@@ -7056,7 +7056,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360017087",
@@ -7095,7 +7095,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "정치 논쟁;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360018024",
@@ -7108,7 +7108,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360018074",
@@ -7238,7 +7238,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;개발 논쟁",
     "sub_category": "순위/경쟁력;국가간 기술 비교;투자/예산;오픈소스 논란",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9360183926",
@@ -7498,7 +7498,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;정치/이념",
     "sub_category": "순위/경쟁력;국가간 기술 비교;투자/예산;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360025963",
@@ -7771,7 +7771,7 @@
     "companies": "SK텔레콤",
     "main_category": "정책/전략;실용성/활용",
     "sub_category": "소버린 AI;미래 전망",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360032752",
@@ -7797,7 +7797,7 @@
     "companies": "SK텔레콤",
     "main_category": "실용성/활용",
     "sub_category": "미래 전망",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360046073",
@@ -7849,7 +7849,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360032292",
@@ -7875,7 +7875,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360033504",
@@ -7914,7 +7914,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용",
     "sub_category": "성능/품질;국가간 기술 비교;소버린 AI;미래 전망",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360034047",
@@ -8005,7 +8005,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360035865",
@@ -8356,7 +8356,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360039286",
@@ -8954,7 +8954,7 @@
     "companies": "",
     "main_category": "기술력 평가;개발 논쟁",
     "sub_category": "순위/경쟁력;국가간 기술 비교;오픈소스 논란",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360058829",
@@ -9318,7 +9318,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9360192786",
@@ -9357,7 +9357,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용",
     "sub_category": "국가간 기술 비교;소버린 AI;활용처/수요",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360083415",
@@ -9383,7 +9383,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360075985",
@@ -9669,7 +9669,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력;국가간 기술 비교",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9360126867",
@@ -9773,7 +9773,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360087394",
@@ -9864,7 +9864,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9360115452",
@@ -10163,7 +10163,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360112516",
@@ -10384,7 +10384,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용",
     "sub_category": "순위/경쟁력;국가간 기술 비교;소버린 AI;투자/예산;미래 전망",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360157379",
@@ -10462,7 +10462,7 @@
     "companies": "",
     "main_category": "정책/전략",
     "sub_category": "투자/예산",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9361174188",
@@ -10488,7 +10488,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;정치/이념",
     "sub_category": "국가간 기술 비교;소버린 AI;투자/예산;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9361299933",
@@ -10514,7 +10514,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "국가간 기술 비교",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9361292199",
@@ -10527,7 +10527,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략",
     "sub_category": "순위/경쟁력;국가간 기술 비교;투자/예산",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9361309849",
@@ -10618,7 +10618,7 @@
     "companies": "",
     "main_category": "정책/전략",
     "sub_category": "투자/예산",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9360121616",
@@ -10696,7 +10696,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360126946",
@@ -10878,7 +10878,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "성능/품질",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360175569",
@@ -11190,7 +11190,7 @@
     "companies": "",
     "main_category": "정책/전략",
     "sub_category": "투자/예산",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360303779",
@@ -11684,7 +11684,7 @@
     "companies": "SK텔레콤",
     "main_category": "기술력 평가",
     "sub_category": "성능/품질;국가간 기술 비교",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360270432",
@@ -11736,7 +11736,7 @@
     "companies": "SK텔레콤",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360333049",
@@ -11905,7 +11905,7 @@
     "companies": "",
     "main_category": "기술력 평가;실용성/활용",
     "sub_category": "순위/경쟁력;미래 전망",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360325353",
@@ -12009,7 +12009,7 @@
     "companies": "",
     "main_category": "실용성/활용",
     "sub_category": "미래 전망",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360405123",
@@ -12022,7 +12022,7 @@
     "companies": "",
     "main_category": "기술력 평가;실용성/활용;정치/이념",
     "sub_category": "순위/경쟁력;성능/품질;활용처/수요;미래 전망;정치 논쟁",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360318017",
@@ -12048,7 +12048,7 @@
     "companies": "SK텔레콤;LG",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360325799",
@@ -12061,7 +12061,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "순위/경쟁력",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360331965",
@@ -12191,7 +12191,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 4
   },
   {
     "id": "comment_9360372556",
@@ -12438,7 +12438,7 @@
     "companies": "",
     "main_category": "개발 논쟁;정치/이념",
     "sub_category": "오픈소스 논란;민족주의/애국심",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360446948",
@@ -12464,7 +12464,7 @@
     "companies": "",
     "main_category": "정치/이념",
     "sub_category": "정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360386041",
@@ -12516,7 +12516,7 @@
     "companies": "",
     "main_category": "기술력 평가",
     "sub_category": "성능/품질",
-    "sentiment": 4
+    "sentiment": 2
   },
   {
     "id": "comment_9360387547",
@@ -12659,7 +12659,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;개발 논쟁;정치/이념",
     "sub_category": "국가간 기술 비교;투자/예산;오픈소스 논란;정치 논쟁",
-    "sentiment": 5
+    "sentiment": 2
   },
   {
     "id": "comment_9360470733",
@@ -12763,7 +12763,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360874650",
@@ -12789,7 +12789,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360618420",
@@ -12828,7 +12828,7 @@
     "companies": "",
     "main_category": "기타",
     "sub_category": "기타",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360659125",
@@ -12854,7 +12854,7 @@
     "companies": "",
     "main_category": "기술력 평가;정치/이념",
     "sub_category": "순위/경쟁력;국가간 기술 비교;정치 논쟁",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360755031",
@@ -12945,7 +12945,7 @@
     "companies": "",
     "main_category": "정책/전략",
     "sub_category": "소버린 AI",
-    "sentiment": 3
+    "sentiment": 2
   },
   {
     "id": "comment_9360859486",
@@ -12984,7 +12984,7 @@
     "companies": "",
     "main_category": "기술력 평가;정책/전략;실용성/활용",
     "sub_category": "국가간 기술 비교;투자/예산;미래 전망",
-    "sentiment": 1
+    "sentiment": 2
   },
   {
     "id": "comment_9360917879",
